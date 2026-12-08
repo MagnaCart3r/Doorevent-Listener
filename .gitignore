@@ -1,0 +1,5 @@
+.env
+node_modules
+events.db
+door-events.log
+daemon
